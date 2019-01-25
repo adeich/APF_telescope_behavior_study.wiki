@@ -1,4 +1,4 @@
-Welcome to the APF_telescope_behavior_study wiki!
+Contents 
 
 * Intro to what APF does and what's wrong with it.
 * Creating a combined dataset. 
