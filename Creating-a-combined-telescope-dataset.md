@@ -1,3 +1,5 @@
-The Lick Observatory Automated Planet Finder (APF) telescope measures the radial velocity of stars--periodicity in this measurement often implies a planet in orbit of that star. 
+The Lick Observatory Automated Planet Finder (APF) telescope measures the radial velocity of stars--periodicity in this measurement often implies a planet in orbit of that star. It figures out the radial velocity by taking a spectrum of the star and measuring the red shift. The APF is nominally has a measurement precision of 1 m/s -- this is, for perspective, out of a typical ~30,000 km/s radial velocity of a given star. 
 
 ![](http://www.ucolick.org/SaveLick/img/apf_dome.jpg)
+
+The APF measures several dozen stars every night, pausing for a few minutes on each one. Most of these stars are observed for the purpose of hunting for planets. But there are three, specific stars that APF will keep returning to, usually once per night, all of which are known to have zero planets. This serves as a barometer of measurement error. 
